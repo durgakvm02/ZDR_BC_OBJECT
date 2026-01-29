@@ -1,0 +1,5 @@
+@MappingRole: true
+define role ZDR_I_EmployeeTable {
+  grant select on ZDR_I_EmployeeTable
+  where ( ) = ASPECT pfcg_auth ( 'S_TABU_NAM', ACTVT = '03', TABLE = 'ZDR_I_EMPLOYEETABLE' );
+}

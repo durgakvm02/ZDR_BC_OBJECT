@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZDR_I_EmployeeTable_S'
+define service ZDR_UI_EMPLOYEETABLE {
+  expose ZDR_I_EMPLOYEETABLE_S as EmployeeTableAll;
+  expose ZDR_I_EMPLOYEETABLE as EmployeeTable;
+}
